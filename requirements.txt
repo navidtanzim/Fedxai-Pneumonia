@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+scikit-learn
+pillow
+matplotlib
+pydicom
+datasets
+huggingface_hub
+remotezip
+requests
