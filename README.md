@@ -1,7 +1,7 @@
-# Explainable Federated Learning for Pneumonia Diagnosis across Heterogeneous Hospitals
+#Explainable Federated Deep Learning for Privacy-Preserving
+Pneumonia Diagnosis in Heterogeneous Healthcare System.
 
-Code for the paper *"[Explainable Federated Deep Learning for Privacy-Preserving
-Pneumonia Diagnosis in Heterogeneous Healthcare System.]"* ([Md. Navid Tanzim], [journal], [2026).
+Code for the paper *"[]"* ([Md. Navid Tanzim], [journal], [2026).
 
 **Question:** when hospitals really differ (children vs adults, different countries and scanners), does federated
 learning keep Grad-CAM explanations reliable, and do heterogeneity-aware methods (FedProx, FedBN) help?
@@ -64,4 +64,4 @@ The datasets are not redistributed here; the code downloads them from their publ
 
 ## Licence
 
-Code: MIT (see `Md. Navid Tanzim`).
+Code: MIT (see `Licence`).
